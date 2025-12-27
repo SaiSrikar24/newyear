@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>New Year Countdown</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<canvas id="fw"></canvas>
+
+<div class="wrapper">
+
+    <!-- Heading -->
+    <div class="countdown-title">NEW YEAR COUNTDOWN</div>
+
+    <!-- Countdown -->
+    <div class="countdown" id="countdown">
+
+        <div class="circle">
+            <svg viewBox="0 0 140 140">
+                <circle class="bg" cx="70" cy="70" r="60"/>
+                <circle class="progress" id="dProg" cx="70" cy="70" r="60"/>
+            </svg>
+            <div class="time"><span id="d">0</span><small>DAYS</small></div>
+        </div>
+
+        <div class="circle">
+            <svg viewBox="0 0 140 140">
+                <circle class="bg" cx="70" cy="70" r="60"/>
+                <circle class="progress" id="hProg" cx="70" cy="70" r="60"/>
+            </svg>
+            <div class="time"><span id="h">0</span><small>HOURS</small></div>
+        </div>
+
+        <div class="circle">
+            <svg viewBox="0 0 140 140">
+                <circle class="bg" cx="70" cy="70" r="60"/>
+                <circle class="progress" id="mProg" cx="70" cy="70" r="60"/>
+            </svg>
+            <div class="time"><span id="m">0</span><small>MIN</small></div>
+        </div>
+
+        <div class="circle">
+            <svg viewBox="0 0 140 140">
+                <circle class="bg" cx="70" cy="70" r="60"/>
+                <circle class="progress" id="sProg" cx="70" cy="70" r="60"/>
+            </svg>
+            <div class="time"><span id="s">0</span><small>SEC</small></div>
+        </div>
+
+    </div>
+
+    <!-- Celebration -->
+    <div id="celebration" class="hidden">
+        <div class="hand">Happy</div>
+
+        <div class="year-box">
+            <span>2</span><span>0</span><span>2</span>
+            <div class="dial-container">
+                <span class="dial-5">5</span>
+                <span class="dial-6">6</span>
+            </div>
+        </div>
+
+        <div class="hand">New Year</div>
+        <div class="quote" id="quote"></div>
+    </div>
+
+</div>
+
+<!-- JS -->
+<script src="script.js"></script>
+</body>
+</html>
